@@ -3,10 +3,10 @@
 Responsive static portfolio built with HTML, CSS and JavaScript.
 
 ## Deploy
-1. Upload the contents of this folder to the root of `https://deepvejpara.github.io/my_portfolio/`.
+1. Upload the contents of this folder to the root of `deepvejpara.github.io`.
 2. Commit to `main`.
 3. Open Settings → Pages → Deploy from a branch → main / root.
-4. Visit https://deepvejpara.github.io/
+4. Visit https://deepvejpara.github.io/my_portfolio/
 
 ## Customize
 - `projects.js`: edit project descriptions, categories and repository links.
